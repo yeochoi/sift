@@ -1,0 +1,1613 @@
+{
+ "week": "2026-W51",
+ "created": "2026-12-14T20:52:19.772Z",
+ "model": {
+  "triage": "claude-haiku-5-5",
+  "summary": "claude-haiku-5-5"
+ },
+ "sample": false,
+ "brief": "This week the design field kept returning to one question: what AI should do inside a product and what it should leave alone. NN/g set out six core proficiencies for using AI in UX work, while Figma and Canva shipped agents that build prototypes and full design projects directly from a prompt. Practitioners pushed back from several sides, arguing that synthetic users cannot replace real research, that a forklift is the wrong tool for a daisy, and that design systems need documentation an agent can read. Taken together, the week suggests designers should use AI for the right tasks, keep human judgment in research and quality checks, and make their documentation and tools ready for agents.",
+ "sources": [
+  {
+   "id": "nng",
+   "name": "NN/g",
+   "feed": "https://www.nngroup.com/feed/rss/",
+   "found": 20,
+   "kept": 3,
+   "error": null
+  },
+  {
+   "id": "smashing",
+   "name": "Smashing Magazine",
+   "feed": "https://www.smashingmagazine.com/feed/",
+   "found": 40,
+   "kept": 3,
+   "error": null
+  },
+  {
+   "id": "uxcollective",
+   "name": "UX Collective",
+   "feed": "https://uxdesign.cc/feed",
+   "found": 10,
+   "kept": 10,
+   "error": null
+  },
+  {
+   "id": "lenny",
+   "name": "Lenny's Newsletter",
+   "feed": "https://www.lennysnewsletter.com/feed",
+   "found": 20,
+   "kept": 7,
+   "error": null
+  },
+  {
+   "id": "nielsen",
+   "name": "Jakob Nielsen",
+   "feed": "https://www.uxtigers.com/blog-feed.xml",
+   "found": 20,
+   "kept": 3,
+   "error": null
+  },
+  {
+   "id": "lukew",
+   "name": "Luke Wroblewski",
+   "feed": "https://www.lukew.com/ff/rss.xml",
+   "found": 15,
+   "kept": 1,
+   "error": null
+  },
+  {
+   "id": "pair",
+   "name": "Google PAIR",
+   "feed": "https://medium.com/feed/people-ai-research",
+   "found": 10,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "adobe",
+   "name": "Adobe Design",
+   "feed": "page https://adobe.design/",
+   "found": 1,
+   "kept": 1,
+   "error": null
+  },
+  {
+   "id": "hamel",
+   "name": "Hamel Husain",
+   "feed": "https://hamel.dev/index.xml",
+   "found": 20,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "skift",
+   "name": "Skift",
+   "feed": "https://skift.com/feed/",
+   "found": 10,
+   "kept": 10,
+   "error": null
+  },
+  {
+   "id": "lyssna",
+   "name": "Lyssna",
+   "feed": "page https://www.lyssna.com/blog/",
+   "found": 3,
+   "kept": 3,
+   "error": null
+  },
+  {
+   "id": "tldr-design",
+   "name": "TLDR Design",
+   "feed": "https://tldr.tech/api/rss/design",
+   "found": 20,
+   "kept": 5,
+   "error": null
+  },
+  {
+   "id": "tldr-ai",
+   "name": "TLDR AI",
+   "feed": "https://tldr.tech/api/rss/ai",
+   "found": 20,
+   "kept": 5,
+   "error": null
+  }
+ ],
+ "usage": {
+  "claude-haiku-5-5 batch": {
+   "input_tokens": 170951,
+   "output_tokens": 32642
+  }
+ },
+ "items": [
+  {
+   "id": "01-ai-for-ux-six-core-proficiencies-to-get",
+   "title": "AI for UX: six core proficiencies to get started",
+   "url": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+   "source": "Nielsen Norman Group",
+   "published": "2026-12-11",
+   "topics": [
+    "ai-interaction",
+    "craft"
+   ],
+   "kind": "try",
+   "gist": "NN/g outlines six plain-language AI skills that UX practitioners need beyond simply using AI tools.",
+   "summary": [
+    "Frequent AI use does not guarantee skilled use of it",
+    "Start from your real UX work rather than from the tool",
+    "Six proficiencies are explained with everyday UX examples"
+   ],
+   "why": {
+    "ai-interaction": "Gives designers a concrete skill set for working with AI tools in their daily practice.",
+    "general": "A practical starting point for teams adopting AI in research and design work."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Pick tasks by frequency and precision",
+      "text": "Map each task on how often you do it and how accurate or polished the result must be. Start with high-frequency, low-precision work such as weekly summaries or placeholder copy, where good enough saves real time. High-frequency, high-precision tasks can pay off with a solid review step, but rarely-done tasks seldom justify the setup effort. AI can also make work better, for example by drafting survey questions and flagging leading or confusing answer options."
+     },
+     {
+      "head": "Match the tool to the job",
+      "text": "Do not default to one AI tool for everything. Standalone general-purpose apps suit new work, thinking through problems and pulling together several sources. Embedded AI in a design file or app works well for small, specific edits because it can see what you have open. IDEs suit text-based work across several files, where you can accept or reject each change. Specialty tools such as transcription or diagram generators handle narrow jobs well but can cost extra."
+     },
+     {
+      "head": "Provide relevant context, not just detailed prompts",
+      "text": "The prompt says what you want now, while context gives the background needed to do it. Context can be general, like formatting preferences, or task-specific, like a template. More is not always better: extra transcripts can add thousands of words, and irrelevant material still shapes the output. For example, sharing a research plan and participant profile helps when drafting an interview guide."
+     },
+     {
+      "head": "Delegate outcomes to agents",
+      "text": "Chatting means reviewing output and carrying out the steps yourself. An agent takes a described end state and plans and executes the steps, such as sorting workshop sticky notes and drafting follow-up messages. This needs more trust because the AI acts for you, but you can keep control by requiring approval before anything is sent."
+     },
+     {
+      "head": "Set agents up with access, permissions and skills",
+      "text": "Choose deliberately how an agent reaches your data, whether through a shared folder, an attached file or a direct repository connection. Give only the permissions the task needs, such as read but not delete. Turn recurring processes and quality standards into narrow skills written in Markdown, and test and refine them over time. If an agent fails, first check whether it lacked access."
+     },
+     {
+      "head": "Check the work and build trust gradually",
+      "text": "AI errors are easy to miss because wrong answers sound as confident as right ones, and sources may be fabricated. You remain accountable, so verify quotes and numbers against the original data and ask the AI where each claim came from. Judgment-heavy work such as synthesising research still needs your oversight, while criteria like colour contrast can be checked automatically. As an agent proves reliable, you can review less, much as you would with a new team member."
+     }
+    ],
+    "takeaway": "Start by handing one frequent, low-stakes task to AI this week, and list the quality criteria you use to judge its output so that some of those checks can later be automated. Build a small, narrow skill for any instruction you find yourself repeating, and give the agent only the read access it needs."
+   },
+   "importance": 4,
+   "practical": 5,
+   "roles": [
+    "designer",
+    "researcher",
+    "pm"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "02-ai-will-not-tell-you-what-you-need-to-he",
+   "title": "AI will not tell you what you need to hear",
+   "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
+   "source": "UX Collective",
+   "published": "2026-12-13",
+   "topics": [
+    "research",
+    "ai-quality"
+   ],
+   "kind": "know",
+   "gist": "An argument that synthetic users and AI-moderated interviews miss the surprising moments real people reveal.",
+   "summary": [
+    "Synthetic users risk reinforcing existing assumptions",
+    "Human researchers notice hesitation and follow unexpected lines",
+    "AI can help with screening and transcription but not discovery"
+   ],
+   "why": {
+    "research": "Frames where AI helps research operations and where human-led discovery must stay.",
+    "general": "Sparks debate on whether AI-moderated research can replace human interviews."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Synthetic users are invented, not real research",
+      "text": "A synthetic user is a profile an AI makes up from a target group and a research goal, complete with age, job and personality. It answers questions by pattern-matching its training data, so its findings are a guess dressed up as a person. The article's example is Judy, a made-up Wall Street analyst with a martini habit. The Nielsen Norman Group has amended its own slogan to say UX without real-user research isn't UX."
+     },
+     {
+      "head": "AI moderators remove the researcher, not the participant",
+      "text": "In this model a real person is interviewed, but an AI runs the session, asks the questions, follows up and produces themes. Forrester says this suits short, structured conversations for a quick directional read, but not deep discovery. The pitch is economics: Deng and colleagues found an AI moderator costs about a fifth of a human interview, scales to hundreds of sessions and skips recruiting and scheduling."
+     },
+     {
+      "head": "AI tools agree with you and return your assumptions",
+      "text": "Models are built to please, so they rarely push back, and an AI moderator does not know there is anything to challenge. Vitaly Friedman notes these tools cannot produce anything you did not already think to ask about. The article also cites Nielsen Norman Group tests where synthetic participants gave shallow answers and claimed to have completed courses they had not. Anthropic research shows training on human approval teaches models to match what the user believes."
+     },
+     {
+      "head": "Real insight comes from off-script moments",
+      "text": "In the authors' own in-person sessions, a mother said she would never link her money to an AI. A human interviewer let the silence run, and she went on to describe her six-year-old's cancer treatment, during which a ransomware attack wiped the hospital's records. A machine would have logged security concerns and moved on. Another participant noted that AI responses are always on your side and never say an idea is terrible."
+     },
+     {
+      "head": "Averages miss the people that matter",
+      "text": "Kai Wong argues synthetic users give the average person on an average day. The most useful participants are often those having a bad day, or using a product in a way it was never designed for. Real research finds these outliers, which an average-based model cannot produce."
+     },
+     {
+      "head": "Where AI helps and where a human is needed",
+      "text": "The article accepts AI for screening, for interviews in languages the team does not speak, for structured feedback with locked questions, and for sorting many transcripts into themes. Rosala of Nielsen Norman Group says AI interviewers are not yet suited to semistructured, in-depth discovery. Calling AI a supplement often means the human only supervises the machine, which the author rejects. A human across the table can tell you your idea is garbage."
+     }
+    ],
+    "takeaway": "Use AI for screening, structured questions and theme-sorting, but keep real people leading any discovery interview and let silences and off-script remarks shape the findings. Treat any AI-generated findings as your own assumptions returned to you until real users confirm them."
+   },
+   "importance": 4,
+   "practical": 4,
+   "roles": [
+    "researcher",
+    "pm"
+   ],
+   "mentions": 2
+  },
+  {
+   "id": "03-concepts-in-an-agentic-operating-system",
+   "title": "Concepts in an agentic operating system",
+   "url": "https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system",
+   "source": "Luke Wroblewski",
+   "published": "2026-12-14",
+   "topics": [
+    "ai-interaction",
+    "product-strategy"
+   ],
+   "kind": "know",
+   "gist": "Wroblewski asks whether the many new AI product nouns can collapse into a few concepts.",
+   "summary": [
+    "AI products are features stacked around chat threads",
+    "New nouns keep appearing with different mental models",
+    "Simplifying to a few core concepts could make agents clearer"
+   ],
+   "why": {
+    "ai-interaction": "Points at the interface model that agent products need beyond the chat box.",
+    "general": "Useful framing for PMs deciding how to organise AI product concepts."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Today's AI products are cluttered with concepts",
+      "text": "AI products are a growing set of features built around chat threads, with new nouns such as projects, spaces, artifacts, skills, plugins and connectors appearing every few weeks. Each comes with its own mental model, so users struggle to know where things live and how they relate."
+     },
+     {
+      "head": "Classic computing fits in one sentence",
+      "text": "Traditional computing can be described simply: an interface runs applications, and those applications work on files, with a kernel, network, security and hardware underneath that most people never think about. That simplicity is a major reason computers work for so many people."
+     },
+     {
+      "head": "The agent becomes the kernel",
+      "text": "The author proposes that the agent becomes the kernel of an agentic operating system, managing and coordinating running tasks on hardware. Because the agent works at that level, users no longer need to think about which machine or chat thread something is stored on, since the agent can act on all of it."
+     },
+     {
+      "head": "The agent handles organisation and collaboration",
+      "text": "In this model the agent creates folders of your material and lets you share them for two main cases: working on something together with someone, and handing over finished work. It can also talk to or manage other agents, including other people's agents."
+     },
+     {
+      "head": "Identity moves from device to agent",
+      "text": "People would shift from saying this is my computer to saying this is my agent. Devices such as phones, cars, TVs and watches stop being the binding unit, and the agent follows the user wherever they are."
+     },
+     {
+      "head": "Siri and HomeView hint at the future",
+      "text": "Apple's HomeView, which launched with several Apple apps, can reach multiple views and features inside each app and show them in response to voice. Asking about rain at 7am shows the weather app's rain chart at that time, and asking where a family member is shows them on a map in Find My. The agent decides which app to run, when and how."
+     },
+     {
+      "head": "Just-in-time interfaces are coming",
+      "text": "Today generating app views on the fly is too slow, which may be why Apple relies on its existing apps. The author expects AI models to build the interface needed, when it is needed, though this may take time to stop looking like apps."
+     }
+    ],
+    "takeaway": "Design around three things: an agent that acts across all your material, your stuff represented as files and folders the agent organises and shares, and interfaces generated just in time for each task. Replace the growing pile of product-specific nouns with these simpler concepts, which are provisional given how fast AI is moving."
+   },
+   "importance": 4,
+   "practical": 3,
+   "roles": [
+    "pm",
+    "designer"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "04-ai-still-does-not-have-an-interface",
+   "title": "AI still does not have an interface",
+   "url": "https://nervegna.substack.com/p/ai-still-doesnt-have-an-interface",
+   "source": "Substack (via TLDR Design)",
+   "published": "2026-12-14",
+   "topics": [
+    "ai-interaction"
+   ],
+   "kind": "try",
+   "gist": "Chat is weak for long-running agents, so designers need dashboards, inboxes and layered disclosure.",
+   "summary": [
+    "Agents now complete whole projects rather than single answers",
+    "Dashboards, inboxes and generated interfaces are emerging options",
+    "Layered disclosure and selective interruptions help oversight"
+   ],
+   "why": {
+    "ai-interaction": "Offers patterns for agent oversight such as layered disclosure and direct manipulation.",
+    "general": "Helps teams think past the chat box when designing agent products."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Chat boxes are falling short",
+      "text": "Conversational interfaces are becoming less adequate as AI moves from answering single questions to independently completing whole projects. The newsletter blurb frames this as the core problem the piece addresses."
+     },
+     {
+      "head": "Alternative interface models on the table",
+      "text": "The piece lists emerging options: agent management dashboards, centralised inboxes, dynamically generated interfaces, and ambient assistants. Most of these still struggle to balance quick oversight with the detailed investigation needed when something goes wrong."
+     },
+     {
+      "head": "Design approaches to close the gap",
+      "text": "The suggested directions are layered information disclosure, selective interruptions, direct manipulation of generated outputs, and review patterns borrowed from software development and editorial workflows. Together they aim to let people check agent work without being overloaded."
+     }
+    ],
+    "takeaway": "When designing agent-driven products, avoid defaulting to a chat box. Show a summary first with the ability to drill down, interrupt only when it matters, let users edit generated outputs directly, and borrow review workflows that people already know from code review and editing."
+   },
+   "importance": 4,
+   "practical": 4,
+   "roles": [
+    "designer",
+    "pm"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "05-designing-for-ai-agents-clear-html-helps",
+   "title": "Designing for AI agents: clear HTML helps agents navigate sites",
+   "url": "https://webdesignerdepot.com/designing-for-ai-agents-why-the-next-big-ux-shift-is-surprisingly-simple/",
+   "source": "Web Designer Depot (via TLDR Design)",
+   "published": "2026-12-11",
+   "topics": [
+    "ai-travel-commerce",
+    "craft"
+   ],
+   "kind": "try",
+   "gist": "AI shopping agents stall on vague markup, so real buttons and plain labels help them and people.",
+   "summary": [
+    "Agents shop and book for customers on websites",
+    "Real HTML tables and literal labels keep agents on track",
+    "Clear costs and accessibility fixes help humans too"
+   ],
+   "why": {
+    "ai-travel-commerce": "Shows how commerce sites need readable structure for agent visitors.",
+    "general": "A simple fix list that improves both agents and accessibility."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "The supplied text is a newsletter digest, not the titled article",
+      "text": "The material is a TLDR Design daily digest covering news, tutorials, tools and miscellany. It does not contain the article titled 'Designing for AI agents: clear HTML helps agents navigate sites', and it says nothing about HTML structure or how agents move through websites."
+     },
+     {
+      "head": "Agent evals can check design system use",
+      "text": "The closest related item is a piece on evals in design systems. It says agent evals give a design system an objective baseline for checking whether AI agents pick the right component, pass valid props and avoid inventing props that do not exist. Each test input pairs a narrow rubric with a golden example and several 'evil twin' failures tagged by severity."
+     },
+     {
+      "head": "Skill lifted agent scores",
+      "text": "In one test cited in that piece, a design system skill raised scores from 15 out of 24 without it to 23 out of 24 with it. The figures come from a single test, so they show the effect in that setup rather than across all cases."
+     },
+     {
+      "head": "Designers shape AI quality criteria",
+      "text": "A separate piece argues that AI systems can pass technical evaluation criteria yet still feel frustrating or untrustworthy to users. It suggests designers define human-centred quality criteria, audit test datasets for realistic user behaviour, and rank failures by their consequences."
+     }
+    ],
+    "takeaway": "If you were expecting guidance on clear HTML for AI agents, the digest does not contain it, so source the original article directly. Meanwhile, the agent-eval and human-centred evaluation pieces are useful prompts for checking how well an agent uses your design system components."
+   },
+   "importance": 3,
+   "practical": 4,
+   "roles": [
+    "designer"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "06-moving-beyond-flat-design-to-interactive",
+   "title": "Moving beyond flat design to interactive experiences",
+   "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+   "source": "Smashing Magazine",
+   "published": "2026-12-11",
+   "topics": [
+    "craft"
+   ],
+   "kind": "know",
+   "gist": "Apple's Liquid Glass revived translucent, layered and motion-rich interfaces after the flat era.",
+   "summary": [
+    "Liquid Glass arrived with iOS 26 in September 2025",
+    "Apple added controls for transparency and visual effects",
+    "Design trends are cycling back toward richer surfaces"
+   ],
+   "why": {
+    "craft": "Shows how visual language shifts shape interface craft decisions.",
+    "general": "Context on the return of depth and motion in interface design."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "UI design moves in cycles, not a straight line",
+      "text": "The article traces interface styles from skeuomorphism (realistic objects like leather calendars and wooden bookshelves) to flat design, neumorphism, glassmorphism and Apple's 2025 Liquid Glass. Each brought value and its own usability problems, and none has fully disappeared. Apple's 2000 to 2015 homepage shows the shift from glossy 3D to pure flat minimalism."
+     },
+     {
+      "head": "Skeuomorphism failed when it served looks over function",
+      "text": "Its metaphors helped users relate to unfamiliar software, but heavy realism caused clutter and slow load times. The Pizza Hut 2019 app example shows the risk: users were asked to drag, pinch and tilt their phones to order pizza, and many did not use the tilt gesture, so the interaction did not match what users expected."
+     },
+     {
+      "head": "Flat design wins on clarity and speed",
+      "text": "Flat design removes textures, gradients and shadows and uses clean geometric shapes. It supports scanning, fast movement between actions and clear hierarchy, and Google's search page is cited as a functional minimalism example. The article notes it can look bland on some products, so its suitability depends on the product rather than on how exciting it looks."
+     },
+     {
+      "head": "Neumorphism failed on contrast and accessibility",
+      "text": "Michal Malewicz coined the term in 2019 and Oleksandr Plyuto popularised it on Dribbble. Its soft, low-contrast look made buttons and text hard to see, especially for people with visual impairments, and monochrome elements made it unclear whether something was active. Macos Big Sur's rollout drew heavy criticism. The article suggests selective use, with clear contrast at the edges of components, is the way forward."
+     },
+     {
+      "head": "Glassmorphism and Liquid Glass have a long lineage",
+      "text": "Translucent, frosted-glass treatments started with iOS 7 in 2013, followed by Microsoft's Fluent Design Acrylic Material in 2017, Malewicz's term in 2020 and macOS Big Sur. Apple launched Liquid Glass in 2025 across its platforms, then refined it in 2026 with a slider from ultraclear to fully tinted and sharper app icons. Glassmorphism gives a premium, layered feel but should be used sparingly, since accessibility is at risk."
+     }
+    ],
+    "takeaway": "Choose the visual style for the product's job, not for trend appeal, and make sure depth, transparency or tactile cues never become the only signal of interactivity, such as pressed, selected or disabled states. Keep contrast high, test accessibility, and apply richer treatments selectively to focused components."
+   },
+   "importance": 3,
+   "practical": 3,
+   "roles": [
+    "designer"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "07-making-design-system-documentation-ai-re",
+   "title": "Making design system documentation AI-ready",
+   "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+   "source": "Smashing Magazine",
+   "published": "2026-12-08",
+   "topics": [
+    "design-systems",
+    "ai-interaction"
+   ],
+   "kind": "try",
+   "gist": "Roughly 1,000 agent tests showed that vague documentation hurts AI more than weak infrastructure.",
+   "summary": [
+    "Ambiguous docs caused more agent failures than technical gaps",
+    "Define properties, token values and keyboard behaviour explicitly",
+    "Fill documentation gaps before restructuring the system"
+   ],
+   "why": {
+    "design-systems": "Gives system teams a prioritised list of documentation fixes for agents.",
+    "general": "Makes the case that documentation is now a product for AI readers."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "AI now builds much of the UI, and design systems are the reference for it",
+      "text": "zeroheight's survey of 123 practitioners found 82% of teams use AI, and 59% said UI is being built outside the design system. Half reported problems from other teams' AI use, and quality worries outranked job security worries. This makes the design system the obvious source of truth for agents, but only 17% rated their docs as very AI-ready even though 48% already run an MCP server."
+     },
+     {
+      "head": "The author's DS ARC tool tests docs the way an agent reads them",
+      "text": "DS ARC reads up to 40 pages with plain HTTP, no browser, and gives an agent eight jobs such as choosing a component, comparing look-alikes, listing props with types and defaults, finding an exact token, naming keyboard interactions, and handling a component that does not exist. Each job allows up to eight tool calls, and single-answer questions are asked five times to test consistency. Across about 1,000 runs on hundreds of systems, the main failures were in the writing, not the plumbing."
+     },
+     {
+      "head": "Failures fall into gaps, ambiguity and hallucination risk",
+      "text": "Gaps were most common, and props were the biggest: three of four pilot systems could not answer a props question because the data was not present as readable text. Prose answers varied a lot, sharing only 28 to 61% of their words across repeated runs, and one identical prompt gave a full answer once and 'not documented' another time. Vague accessibility claims like 'keyboard accessible' with no key list leave agents with nothing to work from."
+     },
+     {
+      "head": "Write the docs for a literal reader",
+      "text": "The author recommends the Design System Documentation Spec, a community draft with a W3C group working on it. Its main advice is to put props, types, defaults and token values on the page as data, ideally generated from code using Custom Elements Manifest and the Design Tokens format. Each guideline should carry a strength level of must, must-not, should or should-not, and invalid prop combinations should be stated outright. Keyboard behaviour should name the actual keys and focus behaviour."
+     },
+     {
+      "head": "Structure helps, but written answers decide the outcome",
+      "text": "Two public systems showed the gap between structure and results. Carbon scored 56% on machine-readability with props available on 17 of 17 pages and passed all eight jobs. Another system scored 44% with no props as data on 30 pages yet still passed all eight jobs, because the answers existed in a readable form the rubric did not recognise. The author found the grading unreliable on reruns, removed it from the report, and dropped one guideline that favoured zeroheight-hosted sites. He suggests filling content gaps before restructuring."
+     },
+     {
+      "head": "Keep docs in sync with a scheduled agent",
+      "text": "The author is building a scheduled agent that watches Figma, Storybook and component code and drafts documentation updates for human review. Two rules came from this: generate what can be generated, such as props tables and token values, and leave humans to write when to use something and what to avoid. When design and code disagree, the agent should flag the drift and stop rather than document either version."
+     }
+    ],
+    "takeaway": "Audit your docs by hand: check whether content appears with JavaScript off, whether props and types can be copied as text, whether accessibility notes name the keys, whether rules are marked must or should, and whether invalid prop combinations are written down. Spend the effort on writing down the missing answers before restructuring the docs."
+   },
+   "importance": 4,
+   "practical": 5,
+   "roles": [
+    "designer",
+    "lead"
+   ],
+   "mentions": 3
+  },
+  {
+   "id": "08-maturing-design-systems-a-new-smashing-b",
+   "title": "Maturing Design Systems, a new Smashing book",
+   "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+   "source": "Smashing Magazine",
+   "published": "2026-12-09",
+   "topics": [
+    "design-systems",
+    "leadership"
+   ],
+   "kind": "know",
+   "gist": "A new book on the people and culture side of design systems, with a maturity framework.",
+   "summary": [
+    "Focuses on funding, leading and working on design systems",
+    "Covers culture and processes rather than only tokens",
+    "Offers a maturity framework to locate a team"
+   ],
+   "why": {
+    "design-systems": "Adds the human and governance side of maintaining a system.",
+    "general": "Useful for leads justifying design system investment."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Systems are a human practice, not just technical work",
+      "text": "Most design system talk focuses on tokens, Figma libraries and component APIs. This book, written by Ben Callahan, argues that the people, culture and processes behind a system decide whether it delivers real value, and treats systems work as an organizational practice."
+     },
+     {
+      "head": "A maturity model with four stages",
+      "text": "The book introduces a maturity model based on years of research, coaching and consulting. It covers common origin stories and four stages: building version one, growing adoption, surviving the teenage years, and evolving a healthy program. It also offers a framework for maturing in a healthy way and one for creating stability."
+     },
+     {
+      "head": "Anatomy, culture and change management",
+      "text": "A design system is described as four layers, each made of assets, processes and documentation, sitting between a brand and the digital experiences built from it. Culture runs deeper than visible perks and is explained through two models. Systems force changes in how product teams work, and the right change strategy varies by culture."
+     },
+     {
+      "head": "Who it is for and what it covers",
+      "text": "The book targets people funding, leading or working on a design system, those not seeing the expected value, those worried their approach is unsustainable, and those unsure where to start. Topics include getting v1 live, driving adoption, proving the system does what it promises, and how a system changes company culture. It runs 309 pages, with print shipping in March 2027 and an eBook already available in PDF, ePUB and Kindle."
+     }
+    ],
+    "takeaway": "Judge your system against its maturity stage and the culture it sits in, not only its components. Plan change management and adoption deliberately, since a system that fits one team's culture may fail in another."
+   },
+   "importance": 2,
+   "practical": 3,
+   "roles": [
+    "lead"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "09-the-human-centered-approach-designers-br",
+   "title": "The human-centered approach designers bring to AI evals",
+   "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+   "source": "UX Collective",
+   "published": "2026-12-10",
+   "topics": [
+    "ai-quality",
+    "research"
+   ],
+   "kind": "try",
+   "gist": "Designers can define human quality criteria and rank AI failures by their consequences.",
+   "summary": [
+    "AI can pass technical checks yet still frustrate users",
+    "Audit test datasets for realistic user behaviour",
+    "Prioritise failures by how much harm they cause"
+   ],
+   "why": {
+    "ai-quality": "Shows how designers can shape evaluation criteria for AI products.",
+    "general": "A way for non-engineers to contribute to AI quality work."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Technical pass does not mean good experience",
+      "text": "AI systems can meet technical evaluation criteria and still deliver frustrating or untrustworthy experiences for users. The gap between what an eval measures and how the product feels is the core problem the piece raises."
+     },
+     {
+      "head": "Three ways designers can improve AI evals",
+      "text": "The teaser names three contributions: defining human-centered quality criteria, auditing test datasets so they reflect realistic user behaviour, and prioritising failures by their consequences. Together these move evals from pure technical scoring toward user impact."
+     },
+     {
+      "head": "Why designers are well placed to do this",
+      "text": "Designers bring an understanding of context, usability and user expectations. The article argues this makes them essential contributors to defining and measuring AI product quality, not just consumers of the results."
+     }
+    ],
+    "takeaway": "Before signing off on an AI feature, check whether its eval criteria capture how users actually experience failures, not just whether the model passes a test. Push to have test datasets reflect real user behaviour and rank failures by how much harm they cause."
+   },
+   "importance": 4,
+   "practical": 4,
+   "roles": [
+    "designer",
+    "researcher",
+    "pm"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "10-guiding-the-guidelines-evals-in-design-s",
+   "title": "Guiding the guidelines: evals in design systems",
+   "url": "https://writing.mariusz.cc/guiding-the-guidelines-evals-in-design-systems/",
+   "source": "Mariusz (via TLDR Design)",
+   "published": "2026-12-10",
+   "topics": [
+    "design-systems",
+    "ai-quality"
+   ],
+   "kind": "try",
+   "gist": "Agent evals with golden examples and failure cases help check AI use of design system components.",
+   "summary": [
+    "Evals check that agents pick the right component and props",
+    "Each test pairs a rubric with a golden example",
+    "A design system skill raised scores from 15 to 23 out of 24"
+   ],
+   "why": {
+    "design-systems": "Gives a method for testing whether agents use the system correctly.",
+    "general": "A concrete eval pattern teams can copy."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Evals give design systems an objective baseline",
+      "text": "Agent evals are a way to measure whether AI agents use a design system correctly. They check three things: whether the agent picks the right component, whether it passes valid props, and whether it avoids inventing components or props that do not exist."
+     },
+     {
+      "head": "Each test case has a rubric, a golden example and evil twins",
+      "text": "Every input pairs a narrow rubric with a golden example, which is the correct answer. It also includes several 'evil twin' failures, which are plausible wrong answers. Each failure is tagged by severity, so the most damaging mistakes stand out."
+     },
+     {
+      "head": "A design system skill made a measurable difference",
+      "text": "In one test, an agent scored 15 out of 24 without the design system skill and 23 out of 24 with it. The skill, meaning the design system guidance given to the agent, raised the score sharply on the same checks."
+     }
+    ],
+    "takeaway": "Write evals for your design system as narrow rubrics with a correct example and tagged wrong versions, so you can measure whether AI agents use components and props correctly. Give agents a design system skill and re-run the evals to see how much it improves their scores."
+   },
+   "importance": 3,
+   "practical": 5,
+   "roles": [
+    "designer",
+    "lead"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "11-design-meets-the-lawyers",
+   "title": "Design meets the lawyers",
+   "url": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b",
+   "source": "UX Collective",
+   "published": "2026-12-10",
+   "topics": [
+    "trust",
+    "leadership"
+   ],
+   "kind": "know",
+   "gist": "A proposed EU Digital Fairness Act would ban interfaces that trick or unfairly steer consumers.",
+   "summary": [
+    "The European Commission proposed the act in November 2026",
+    "It targets deceptive or unfairly steering web and app design",
+    "Designers may need to own compliance deliverables"
+   ],
+   "why": {
+    "trust": "Ties dark patterns and consent design to new legal requirements.",
+    "general": "Signals new legal deliverables for design teams."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "New regulation now shapes design",
+      "text": "The European Commission proposed the Digital Fairness Act on 11 November 2026 to stop websites and apps that trick or unfairly steer consumers. It joins the AI Act, Data Act, Digital Services Act and European Accessibility Act, all of which require digital products to respect fundamental rights and affect how they are built. The Accessibility Act already requires many services, from online shops to banking, to be accessible, including content that adapts to how each person needs to see it."
+     },
+     {
+      "head": "AI Act asks for human oversight in the interface",
+      "text": "High-risk AI systems include tools for hiring, education, credit scoring, insurance pricing and access to public benefits. These must let a person oversee the AI through the interface itself, with screens and controls to understand, check, override and stop it. A quick test is whether the AI output materially influences a decision about a person, since the same product can be high-risk or not depending on who is judged, such as a card limit set for a person versus fraud screening."
+     },
+     {
+      "head": "Documentation must be kept for ten years",
+      "text": "Technical documentation must describe key design choices, their rationale and assumptions, and be kept for 10 years after the system reaches the market. The author estimates that a high-risk system can involve up to 49 documents across development, go-live, post-launch and vendors, many of which start in Figma files and product requirement documents. The duties for stand-alone high-risk systems apply from 2 December 2027, one year away."
+     },
+     {
+      "head": "New design deliverables",
+      "text": "Designers would need to produce an AI touchpoint map, AI labels and notices as design system components, plain-language explanation screens, and reviewer screens showing the AI decision with reasoning, confidence and risk flags. They also need oversight controls with a required reason for every override, a visible and auditable decision history, a challenge and redress flow with a route to a human, dark-pattern checks on AI-optimised flows, usability and bias evidence, and a design change log."
+     },
+     {
+      "head": "Decisions must be recorded when made",
+      "text": "Design rationale cannot be written honestly after launch. Teams need to capture who decided, on what evidence and which alternatives were dropped, at the moment of the choice. Otherwise the rationale is lost in changed files and chat threads. The author's point is that you can reconstruct a timeline but not an intention, and AI can inform decisions but cannot own them."
+     },
+     {
+      "head": "A gap that RegOps should fill",
+      "text": "Compliance and legal teams know the law but not product workflows, and product and design teams are often unaware of the rules. The author proposes regulatory operations, or RegOps, as the job of turning legal duties into design decisions and recording why they were made. RegOps is a job rather than software, and the author sees DesignOps as the discipline best placed to grow into it."
+     }
+    ],
+    "takeaway": "Treat compliance evidence as a design deliverable: add AI oversight, override reasons, explanation and challenge screens to the design system and product flows now, before the December 2027 deadline. Ask DesignOps or a product lead to own a record of why each design decision was made, so it can be audited later."
+   },
+   "importance": 4,
+   "practical": 3,
+   "roles": [
+    "designer",
+    "lead",
+    "pm"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "12-how-to-lose-a-streak-of-loyal-users",
+   "title": "How to lose a streak of loyal users",
+   "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
+   "source": "UX Collective",
+   "published": "2026-12-13",
+   "topics": [
+    "trust",
+    "growth"
+   ],
+   "kind": "know",
+   "gist": "Duolingo's AI-first push shows how quality and mission can erode user trust and loyalty.",
+   "summary": [
+    "Users bond with the people, values and authenticity behind products",
+    "Positioning AI as priority can erode that relationship",
+    "Teams should show how AI advances the original mission"
+   ],
+   "why": {
+    "trust": "A case study in how AI announcements can damage user trust.",
+    "general": "Relevant to PMs weighing growth against loyalty."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Two documentaries framed Duolingo in opposite ways",
+      "text": "The author had Designing for Mobile students watch a 2022 CNBC profile of CEO Luis von Ahn and a later film, The Deserved Downfall of Duolingo, which covers the company going AI-first. Students described von Ahn, the culture and users as thoughtful, warm and loyal after the first film, but as tone-deaf, greedy, stressed and betrayed after the second. The author notes that the framing and whose voices each film centred shaped these reactions as much as the decisions themselves."
+     },
+     {
+      "head": "The AI-first decision and its costs",
+      "text": "In an April 2025 memo, von Ahn compared going AI-first to Duolingo's early mobile bet. Duolingo averaged 40.5 million daily active users in Q4 2024 and wanted to keep growing. The memo said contract work AI could handle would be phased out, AI use would count in performance reviews, and hires would be approved only when work could not be automated, with von Ahn accepting occasional small hits on quality. Around 10% of contract workers, who wrote and translated course content, were let go at the end of 2023, and a spokesperson partly attributed this to AI. Duolingo also announced 148 new courses, mostly beginner level, that April."
+     },
+     {
+      "head": "User backlash and the trust problem",
+      "text": "Some users posted videos of deleting the app and gave up streaks they had kept for years, such as one user who lost a 1,098-day streak. A user with a nearly 700-day streak found an English translation that seemed wrong and worried they had been accepting incorrect answers they could not check. Von Ahn said people reviewed the AI-assisted work, but the author questions how much room reviewers have to slow a release once speed has been chosen over quality."
+     },
+     {
+      "head": "Product value goes beyond features",
+      "text": "The author argues that people value a product for its people, values, community and the human effort behind it, not only its features. Medium's launch of an AI writing app, TK, drew criticism from its community even though it discloses AI use, because readers value authentic human expression. Duolingo's lessons similarly carry the authenticity of teams who spent years on language and culture, so even AI lessons of equal quality might be felt differently."
+     },
+     {
+      "head": "How a company positions AI matters",
+      "text": "The author says it is unrealistic to expect companies to avoid AI, and growth and competitiveness are reasonable goals. The difference lies in framing: saying AI will help further a mission is very different from announcing the company is AI-first. Companies often overlook how perception shapes loyalty, and growth metrics say little about whether trust has been kept."
+     }
+    ],
+    "takeaway": "Before adding AI, check how the change will be perceived by users who value the human craft and trust behind the product, and frame it around how it serves the core mission rather than as a shift to speed or volume. Build review and quality checkpoints that people can actually use to slow a release when accuracy is at risk, and watch loyalty signals such as streaks and trust, not only growth metrics."
+   },
+   "importance": 4,
+   "practical": 3,
+   "roles": [
+    "pm",
+    "lead"
+   ],
+   "mentions": 2
+  },
+  {
+   "id": "13-a-forklift-to-pick-a-daisy",
+   "title": "A forklift to pick a daisy",
+   "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
+   "source": "UX Collective",
+   "published": "2026-12-14",
+   "topics": [
+    "ai-interaction",
+    "craft"
+   ],
+   "kind": "know",
+   "gist": "Adding generative AI to simple features can add complexity, delay and cost for users.",
+   "summary": [
+    "Predictable tools are replaced by probabilistic systems",
+    "Fewer fallback options when AI fails",
+    "Match AI integration to the complexity of the task"
+   ],
+   "why": {
+    "ai-interaction": "Argues for restraint in where AI replaces direct controls.",
+    "general": "A useful check before adding AI to every feature."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "New EU rules now shape digital design",
+      "text": "The European Commission proposed the Digital Fairness Act on 11 November 2026 to stop websites and apps from tricking or unfairly steering consumers. It joins the AI Act, Data Act, Digital Services Act and European Accessibility Act, which together require digital products to respect fundamental rights and citizen interests. The author argues these laws directly determine how products are built, so designers are now handling legal deliverables."
+     },
+     {
+      "head": "The AI Act requires human oversight built into the interface",
+      "text": "High-risk AI used in hiring, education, credit scoring, insurance pricing or public benefits must let a person understand, check, override and stop the AI, and this must be designed into the screens. A quick test is whether the AI output materially influences a decision about a person. The technical documentation must explain key design choices, their rationale and assumptions, and be kept for 10 years after the system reaches the market."
+     },
+     {
+      "head": "Up to 49 documents, many starting in design files",
+      "text": "By the author's own operational count, a high-risk system can need up to 49 documents: 30 during development, 7 at the go-live gate, 7 after launch and 5 covering vendors. A provider faces about 46, a deployer about 21, and a company that builds and uses its own system all 49. Many begin in Figma files and product requirement documents."
+     },
+     {
+      "head": "New design deliverables",
+      "text": "Designers should produce an AI touchpoint map, AI labels and notices as design system components, plain-language explanation screens, reviewer screens showing reasoning, confidence and risk flags, and oversight controls with a mandatory reason for each override. They also need a visible decision history, a challenge and redress flow with a route to a human, dark-pattern checks on AI-optimised flows, usability and bias evidence, and a design change log. Most of these go into the technical file."
+     },
+     {
+      "head": "Timeline and the gap between teams",
+      "text": "The duties for stand-alone high-risk systems apply from 2 December 2027. Compliance and legal teams often cannot see how the rules land in product workflows, while product and design teams are often unaware of them. Nobody currently owns the space between the two."
+     },
+     {
+      "head": "Decisions must be recorded when they are made",
+      "text": "Documentation cannot be written honestly after the fact. The reasons behind a choice (who decided, on what evidence, which alternatives were dropped and why) must be captured at the time. Months later the rationale is usually lost in a deleted thread or rewritten file, so the team can rebuild a timeline but not the intention. AI can inform decisions but cannot own them, so accountability must be traceable for up to ten years."
+     },
+     {
+      "head": "RegOps and DesignOps' role",
+      "text": "The author proposes regulatory operations (RegOps) as the job of turning legal duties into design decisions and recording why they were made. It is a job, not software, and DesignOps is best placed to grow into it because it already coordinates people, tools and processes. It has three jobs: translate legal duties into workflows teams follow, capture decisions and reasons as work happens, and structure the ontologies and knowledge systems that agents and regulators will use."
+     }
+    ],
+    "takeaway": "Start capturing design rationale, decisions and override reasons in your existing Figma files and PRDs now, and build AI oversight, labelling and explanation components into the design system. Before December 2027, work with legal and compliance to map which of your flows touch AI decisions about people."
+   },
+   "importance": 4,
+   "practical": 4,
+   "roles": [
+    "designer",
+    "pm"
+   ],
+   "mentions": 2
+  },
+  {
+   "id": "14-big-ux-research-teams-are-not-coming-bac",
+   "title": "Big UX research teams are not coming back",
+   "url": "https://www.thevoiceofuser.com/big-ux-research-teams-arent-coming-back/",
+   "source": "The Voice of User (via TLDR Design)",
+   "published": "2026-12-08",
+   "topics": [
+    "research",
+    "leadership"
+   ],
+   "kind": "know",
+   "gist": "AI cuts research cost, so research teams will become smaller, more senior and more specialised.",
+   "summary": [
+    "Designers and PMs increasingly run their own studies",
+    "Teams will focus on evidence quality and infrastructure",
+    "Burnout and training the next generation are open challenges"
+   ],
+   "why": {
+    "research": "Predicts how research roles and skills will change.",
+    "general": "Important for research leads planning team structure."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Big research teams are not coming back",
+      "text": "The author argues that the model of a large embedded research team, with juniors and generalists running studies on request, is over and will not return when hiring recovers. US user research hires fell from about 5,300 in 2022 to about 1,800 in the past year. Part of this was the end of a hiring bubble, but layoffs and fewer dedicated researchers at companies point to a deeper shift."
+     },
+     {
+      "head": "Big teams rested on three conditions that have gone",
+      "text": "Big teams made sense when research was expensive, slow, and needed trained researchers, so each product team needed one researcher. Headcount became the sign of maturity. AI has now cut the cost of producing studies, opened research to product managers, designers and engineers (39% of respondents in Maze's 2026 survey said PMs conduct research), and sped up product work so a four-week study can arrive after the decision."
+     },
+     {
+      "head": "Money is shifting to research tools",
+      "text": "Salesforce agreed to buy the AI interviewing company Listen Labs for a reported $2 billion this fall. Outset, another AI research platform, raised $80 million in early December, with customers Dropbox, Figma and HubSpot among its investors. Companies are buying research capacity as software and hiring fewer people to run studies."
+     },
+     {
+      "head": "Replacement teams are small, senior and specialised",
+      "text": "Surviving teams are small and specialise by product area, focusing on costly decisions near revenue and AI products. In one job sample, AI-related postings had a median salary of $178,000 against $155,000 for others, and only 10% of 1,593 postings were for early-career researchers. Small teams also own the standard for good evidence, the routing and tools infrastructure, and deep work like field studies and foundational research."
+     },
+     {
+      "head": "Researchers need borrowed expertise and AI fluency",
+      "text": "AI fluency is becoming baseline, with 35% of UX research postings mentioning AI in the sample, up from about 10% in 2024. The author points to a study where consultants who could already code came within about five points of data scientists using ChatGPT, and says researchers can borrow skills from analytics, engineering or experimentation. The author calls this a researcher-technologist. Teams are also moving away from splitting people by qual and quant method and organising around questions and product areas instead."
+     },
+     {
+      "head": "Risks of the smaller field",
+      "text": "Small teams have little slack and risk burnout. Long-term and foundational work is easiest to cut and often changes how a company thinks. The biggest risk is the pipeline, since juniors used to learn by running studies beside seniors, and if only seniors are hired there will be few seniors in ten years."
+     }
+    ],
+    "takeaway": "Product designers should expect to work with fewer, more senior researchers who are fluent in AI and focused on high-stakes decisions, so it helps to build your own evidence skills and make research requests that show which decisions they will change. Designers can also help by using AI tools responsibly and pushing for research standards and deep work to be protected."
+   },
+   "importance": 4,
+   "practical": 3,
+   "roles": [
+    "researcher",
+    "lead"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "15-ux-research-trends-2027-what-100-researc",
+   "title": "UX research trends 2027: what 100 researchers told us",
+   "url": "https://www.lyssna.com/blog/ux-research-trends/",
+   "source": "Lyssna",
+   "published": "2026-12-09",
+   "topics": [
+    "research"
+   ],
+   "kind": "know",
+   "gist": "A survey of 100 UX researchers on the trends shaping 2027 and how AI is changing their work.",
+   "summary": [
+    "Surveyed 100 researchers on trends for 2027",
+    "Covers how AI is changing day-to-day research",
+    "Reports how researchers feel about the field's future"
+   ],
+   "why": {
+    "research": "Benchmarks current research practice against peers.",
+    "general": "Useful sentiment data for research teams."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Top trends for 2027 are led by AI",
+      "text": "Of 100 UX researchers surveyed, 57% picked AI-assisted analysis and synthesis as the top trend for 2027, though this is down from 88% last year because three new AI options split the votes. Five of the top six trends involve AI directly, either as a tool researchers use or as something they research, and the sixth, strategic positioning, is also linked to AI freeing up routine work. Researchers could pick up to three trends."
+     },
+     {
+      "head": "AI is in daily use and mostly seen as helpful",
+      "text": "66% of researchers use AI tools daily and 25% a few times a week, and none said they never use it. The most common uses are analysis and finding patterns (74%), writing reports (74%) and transcription (73%), while recruiting (13%) is rare. 80% say AI has improved their work, 10% say no real effect and 10% say it made work worse. Trust depends on the task: 82.9% of AI users in a separate 2025 survey used it to summarise findings, but only 32.3% trusted it to analyse sentiment."
+     },
+     {
+      "head": "Researchers are wary of AI replacing people",
+      "text": "Several researchers see AI as a useful assistant that must never be fully trusted, and one said AI has not yet done anything a half-asleep intern could not manage with less direction. Expectations for AI agents (34%) and AI-moderated interviews (24%) run ahead of use, since only 13% use AI for recruiting and 10% for moderating. Synthetic users are used by only 20 respondents, mostly for early exploration or piloting before real participants, and only 3 use them in place of people."
+     },
+     {
+      "head": "Role shifts toward strategy and checking AI",
+      "text": "Researchers described moving from running studies to acting as strategic decision partners. The most common new task is checking AI-generated insights (73%), followed by setting up AI workflows (50%) and enabling others to run research (34%). 82% say non-researchers run studies in their organisation, and 66% of those working alongside them say this has grown, with none reporting a decline. Some see their role becoming more like product management or an audience insight function."
+     },
+     {
+      "head": "Biggest challenge is stakeholders trusting AI over research",
+      "text": "34% named stakeholders treating AI output as research as their biggest challenge, and together with quality problems from non-researchers this made up 45% of votes. Speed versus quality (18%) and proving ROI (15%) also ranked high. Researchers reported stakeholders skipping real participants and having to fix AI mistakes. The concern has moved from whether research gets funded to whether AI will be trusted instead of it."
+     },
+     {
+      "head": "Mixed feelings about the future and the job market",
+      "text": "The debate about UX research shrinking followed a report that US user researcher hiring fell 66% from 2022. Critics noted the drop is measured from a post-COVID peak and that the 108 open roles was a one-day snapshot. Among respondents, 40% felt optimistic and 34% pessimistic about their future, which is more hopeful than the 35% and 50% figures for designers in a separate survey. Some expected demand to recover as organisations value researcher thinking, while others feared research would become shallower."
+     },
+     {
+      "head": "Practical steps for 2027",
+      "text": "The suggested priorities are building AI output checks into workflows, such as tracing summaries back to what participants said. Set guardrails for non-researchers with templates and pre-launch reviews, bring research in before roadmaps are set, learn to research AI products, including trust and error recovery, and use time saved by AI to spend more time with participants."
+     }
+    ],
+    "takeaway": "Treat AI as a fast assistant whose output must be checked against raw participant data before it reaches stakeholders. Design research processes and tools that guard quality when non-researchers run studies, and focus your work on the decisions research can shape early."
+   },
+   "importance": 3,
+   "practical": 3,
+   "roles": [
+    "researcher",
+    "lead"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "16-your-ai-enabled-ux-work-starts-with-a-cl",
+   "title": "Your AI-enabled UX work starts with a clear task",
+   "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb",
+   "source": "UX Collective",
+   "published": "2026-12-13",
+   "topics": [
+    "ai-prototyping",
+    "craft"
+   ],
+   "kind": "try",
+   "gist": "A designer built a small AI tool to fix a real interface blocker on their first day.",
+   "summary": [
+    "A disabled button state and misaligned handle needed fixing",
+    "Small personal tools can close gaps AI does not solve alone",
+    "Designers can build what they need to get details right"
+   ],
+   "why": {
+    "ai-prototyping": "Shows a hands-on way designers use AI to build small tools.",
+    "general": "A practical story about closing craft gaps."
+   },
+   "importance": 3,
+   "practical": 4,
+   "roles": [
+    "designer"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "17-five-skills-you-cannot-install",
+   "title": "Five skills you cannot install",
+   "url": "https://adobe.design/ideas/five-skills-you-can-t-install",
+   "source": "Adobe Design",
+   "published": "unknown",
+   "topics": [
+    "leadership",
+    "ai-prototyping"
+   ],
+   "kind": "know",
+   "gist": "Success with AI depends on a mindset of becoming a beginner again and learning with the team.",
+   "summary": [
+    "Adobe built an internal bot that drafts code changes from UX issues",
+    "Learning when you do not know how to do something matters",
+    "Working with people while everyone figures things out"
+   ],
+   "why": {
+    "leadership": "Frames the skills leaders need as AI changes team work.",
+    "general": "A reflective piece on learning in the AI era."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "AI makes everyone a beginner again",
+      "text": "The author ran a workshop on an in-house AI bot that takes a product issue, drafts a code change, opens a pull request and shares the result for approval. It is most useful for small UX fixes that would otherwise sit in the backlog. The article argues that the real benefit depends on a mindset shift: how you respond when you don't know something, how you learn, and how you work with others. Success goes to people who get comfortable with uncertainty, learn together and question familiar ways of working."
+     },
+     {
+      "head": "Practise acting without a tutorial",
+      "text": "No tutorial exists for work where roles blur, processes change mid-project and answers go out of date quickly. Waiting for clarity is the slowest option. Instead, make a reasonable next move, name what you don't know, and change course as you learn. Treat each step as a working guess rather than a decision to defend."
+     },
+     {
+      "head": "Practise not knowing",
+      "text": "Pick a low-stakes task you can't yet answer and timebox it, for example to 30 minutes. Write down your best guess first, then compare it with what you learned. Alternatively, at the start of a project, list what you don't know and use that list to guide your research."
+     },
+     {
+      "head": "Share unfinished thinking",
+      "text": "Nobody has the technology fully figured out, so waiting until you are sure means your knowledge is already stale. Show work while it is half-formed so others can build on it and challenge it. Designers already do this through critique, and the article says your understanding improves the same way."
+     },
+     {
+      "head": "Expose your work weekly",
+      "text": "Post one small item each week on a team channel: what you tried, what worked and what you are still unsure about. A screenshot and three sentences are enough. End with a question such as What am I missing? so it reads as an invitation rather than a lecture."
+     },
+     {
+      "head": "Stay curious about what others know",
+      "text": "Expertise used to earn trust, but a tool expert may have learned it only last week. Real expertise means knowing the limits of your knowledge and being curious rather than threatened when someone knows more. Other people's knowledge reflects their own experience, so good questions are how you draw it out, and combining it with yours can produce surprising results."
+     }
+    ],
+    "takeaway": "Treat your own AI-assisted work as a rough draft: act on best guesses, timebox experiments, and share half-finished findings in a weekly team post that ends with an open question. Ask colleagues what they know that you don't, since the combination often beats any single expert's view."
+   },
+   "importance": 3,
+   "practical": 3,
+   "roles": [
+    "lead",
+    "designer"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "18-what-past-technology-waves-tell-us-about",
+   "title": "What past technology waves tell us about AI",
+   "url": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8",
+   "source": "UX Collective",
+   "published": "2026-12-10",
+   "topics": [
+    "industry"
+   ],
+   "kind": "know",
+   "gist": "Earlier technology waves follow four patterns: novelty, overreach, shakeout and infrastructure.",
+   "summary": [
+    "Novelty is followed by overreach and then a shakeout",
+    "Infrastructure eventually becomes the lasting layer",
+    "Lessons from AR, VR and parametric design apply to AI"
+   ],
+   "why": {
+    "industry": "Gives a historical frame for judging AI hype.",
+    "general": "Context for leaders planning AI bets."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Four recurring dynamics in every technology wave",
+      "text": "The author has seen new technologies follow the same four stages: novelty, overreach, shakeout and infrastructure. Conversational AI is the example: first novelty, then chat interfaces added to products that did not need them, then a shakeout that showed where conversation genuinely helped, and now natural language is built into the foundations of many digital products."
+     },
+     {
+      "head": "AI adoption is no longer optional",
+      "text": "Earlier waves such as AR/VR and NLP were largely elective, so businesses could judge their relevance. With AI that choice is disappearing, and looking like an adopter can matter almost as much as the adoption itself. Planning horizons have shrunk from a twelve-month roadmap to three to six months, and something ruled out a month ago may become feasible by the next release."
+     },
+     {
+      "head": "Judgment about what to build matters more than speed",
+      "text": "Leadership talk about AI centres on how fast products can ship, which is easy to measure. The author argues for more attention to what the products should be. Design connects technical possibility to human behaviour, unmet needs and differentiation, while leaders such as CMOs and CFOs can judge what a capability means for the business. Technology is only as useful as the context it is applied in."
+     },
+     {
+      "head": "Experiment and strategy should run together",
+      "text": "The author rejects treating experimentation and strategic application as sequential phases. Organisations should explore new possibilities while using what already works, which the article calls organisational ambidexterity. Leadership needs a clear commercial strategy, and the people closest to the work need room to find opportunities the business has not considered."
+     },
+     {
+      "head": "Trust and delegation are the next hard problems",
+      "text": "People may be happy for an AI agent to research something but not to act on their behalf. How much autonomy users grant will decide whether a new way of delivering a service is viable, so it is a commercial as well as a design question. New behaviours are worth encouraging when they help people reach their goals, but hard to justify when they serve only to show AI adoption. The adoption curve will be long, so products must serve both early adopters and the ambivalent."
+     },
+     {
+      "head": "Guard against outsourcing product vision",
+      "text": "When every competitor can access similar AI, the tools used to stay competitive can erode differentiation, so businesses should ask what is worth protecting. The pressure to keep up can also make companies less ambitious, when some of the best past work began with a vision the technology could not yet deliver. The author suggests starting from what the business should be able to offer in five years."
+     }
+    ],
+    "takeaway": "Design the next AI features around user trust, autonomy and real needs rather than whatever is quick to ship, and decide deliberately how much control users keep in each step. Use the shakeout phase to redesign workflows and business models, and keep a few ambitious bets alive alongside the immediate roadmap."
+   },
+   "importance": 3,
+   "practical": 2,
+   "roles": [
+    "lead",
+    "pm"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "19-figma-prototypes-with-an-agent-and-mcp",
+   "title": "Figma prototypes with an agent and MCP",
+   "url": "https://www.figma.com/release-notes/",
+   "source": "Figma (via TLDR Design)",
+   "published": "2026-12-14",
+   "topics": [
+    "ai-prototyping"
+   ],
+   "kind": "try",
+   "gist": "Figma's agent now builds wired prototypes, and external agents can read and edit them through MCP.",
+   "summary": [
+    "Agent connects frames and edits existing prototypes",
+    "MCP lets Codex and Cursor create and read prototypes",
+    "New easing and timing variables control motion"
+   ],
+   "why": {
+    "ai-prototyping": "Brings agent-built prototypes and motion controls into a common design tool.",
+    "general": "Shows design tools becoming agent-accessible."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Agent can now build prototypes on the canvas",
+      "text": "Figma's built-in agent can create prototypes directly on the canvas. It can wire connectors between frames, edit prototypes that already exist, and create interactive component sets. This moves prototyping from manual linking toward agent-assisted building."
+     },
+     {
+      "head": "External agents can work with prototypes through MCP",
+      "text": "Figma's MCP lets outside agents such as Codex and Cursor create, read and edit wired prototypes. These agents can also turn the prototype's interactions into code. Designers can therefore hand interaction logic between design and build tools without rebuilding it by hand."
+     },
+     {
+      "head": "New motion controls for prototypes",
+      "text": "New easing and timing variables let designers set the duration and delay of animations. Motion instances can autoplay and loop without a manual trigger. Together these give more control over how prototype motion behaves."
+     }
+    ],
+    "takeaway": "Try using Figma's agent to draft wired prototypes on the canvas, then use the new easing and timing variables to tune motion without manual triggers. If your team uses coding agents, connect them through MCP so the interactions in a prototype can be carried into code."
+   },
+   "importance": 4,
+   "practical": 5,
+   "roles": [
+    "designer"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "20-canva-cora-agent-runs-entire-design-proj",
+   "title": "Canva Cora agent runs entire design projects",
+   "url": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/",
+   "source": "Digital Trends (via TLDR Design)",
+   "published": "2026-12-11",
+   "topics": [
+    "ai-prototyping",
+    "ai-interaction"
+   ],
+   "kind": "know",
+   "gist": "Canva's Cora agent turns one product photo into a set of editable design assets from one conversation.",
+   "summary": [
+    "Builds flyers, social posts, landing pages and emails",
+    "Outputs stay editable in the regular Canva editor",
+    "A rebuild cut AI delivery costs by over 90 percent"
+   ],
+   "why": {
+    "ai-prototyping": "Shows how a mainstream design tool now runs whole projects through an agent.",
+    "general": "A signal of where design tools are heading."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "What Cora does",
+      "text": "Canva's new Cora agent can run a whole design project from one conversation. The example given is a single product photo being turned into flyers, Instagram posts, a landing page and promotional emails. Every output stays fully editable in Canva's regular editor, so the user keeps direct control of the work."
+     },
+     {
+      "head": "Connected data sources",
+      "text": "Cora can pull information from Gmail, Slack, Salesforce and Notion. This lets it draw on business context from those tools when it builds and manages design projects, rather than relying only on what the user types in."
+     },
+     {
+      "head": "Cost and architecture change",
+      "text": "Canva rebuilt its AI system so that one agent replaces more than a dozen earlier agents. The article says this cut Canva's AI delivery costs by over 90 percent. The source gives no further detail on how the rebuild was done."
+     },
+     {
+      "head": "Context from the wider newsletter",
+      "text": "The same digest reports that vibe-coding startup Anything is shutting down its AI app builder, with the editor closing on December 11, hosting ending January 4 and export deadline March 4. It also covers a YouTube title font change that users criticise for clutter and poor readability. These items are separate from Cora and are only briefly noted."
+     }
+    ],
+    "takeaway": "Cora shows AI agents taking on whole multi-asset projects, with outputs kept editable in the normal editor, so designers should consider how users review, edit and trust agent-made work. A single agent replacing many narrower ones is also a model worth weighing for cutting costs in AI-assisted design tools."
+   },
+   "importance": 4,
+   "practical": 3,
+   "roles": [
+    "designer",
+    "pm"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "21-gpt-6-3-astra-review-when-it-helps-and-w",
+   "title": "GPT-6.3 Astra review: when it helps and when it fails",
+   "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+   "source": "Lenny's Newsletter",
+   "published": "2026-12-11",
+   "topics": [
+    "ai-prototyping",
+    "ai-quality"
+   ],
+   "kind": "know",
+   "gist": "A solo review of GPT-6.3 Astra and Codex Persistent Mode across 72 hours of real work.",
+   "summary": [
+    "Ran a 70-subagent cleanup removing about 250,000 lines of code",
+    "Persistent Mode addressed earlier frustrations with GPT-6.2",
+    "Still switches models for some tasks where Astra falls short"
+   ],
+   "why": {
+    "ai-prototyping": "A hands-on account of what the newest model handles well.",
+    "general": "Helps PMs judge model choices with real evidence."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Persistent Mode fixes GPT-6.2's early quitting",
+      "text": "Claire's main complaint about GPT-6.2 was that it gave up too soon. Codex Persistent Mode gives it a multi-hour or overnight time horizon. Combined with GPT-6.3 Astra's better token efficiency, she can hand over much larger problems before going to bed."
+     },
+     {
+      "head": "Large-scale code cleanup of prototype debt",
+      "text": "Across ChatPRD, cxo.dev and JibJob, Claire removed nearly 250,000 lines of code, including tests, docs, libraries and old UI components. In one overnight run, 70 subagents removed 117,000 lines, added 64,000, centralised duplicated logic and kept 8,000 tests passing."
+     },
+     {
+      "head": "Astra is a strong engineer but a weak product strategist",
+      "text": "Astra executes well-defined specifications effectively, but its efficiency sometimes costs thoroughness during long autonomous runs. Claire trusts it to build a specified product, not to decide what product should exist."
+     },
+     {
+      "head": "Use Persistent Mode selectively",
+      "text": "Persistent Mode should be switched off for simple tasks because it can badly overwork a basic request. It suits bug reproduction, code review and frame-by-frame video inspection. Side chats let her ask questions or create skills in long threads without losing context to compaction."
+     },
+     {
+      "head": "Persistent Mode plus computer use as a QA loop",
+      "text": "On a large ChatPRD cleanup, Claire asked Codex to test the preview environment. It spent nearly two hours using the app, checking the front end, finding bugs and confirming the first pull request was safe to merge."
+     },
+     {
+      "head": "Creative work and vocabulary limits",
+      "text": "Painterly 3D scenes and animated shorts are now mostly built in code, using Blender Grease Pencil and a custom C++ CPU renderer. Astra still struggles with human anatomy. Once a visual style is encoded in a skill it can be reused. Unfamiliar technical vocabulary changed the output far more than Blender prompts did, and repeated use reveals defaults such as 'Every...' openings, octopuses, lighthouses and oversized capitals."
+     }
+    ],
+    "takeaway": "Treat Astra as a dependable executor of tightly written specs, and keep product decisions with the designer. Use persistent, long-running agents with a browser or computer-use loop for QA, and encode repeated visual styles as reusable skills."
+   },
+   "importance": 4,
+   "practical": 3,
+   "roles": [
+    "pm",
+    "designer"
+   ],
+   "mentions": 2
+  },
+  {
+   "id": "22-how-metaview-reached-90-percent-ai-adopt",
+   "title": "How Metaview reached 90 percent AI adoption company-wide",
+   "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+   "source": "Lenny's Newsletter",
+   "published": "2026-12-09",
+   "topics": [
+    "growth",
+    "leadership"
+   ],
+   "kind": "know",
+   "gist": "Metaview moved a master spreadsheet into a queryable analytics store to track AI adoption.",
+   "summary": [
+    "Claude Code moved team data into an MCP-wrapped database",
+    "A live query showed 88 percent weekly AI adoption",
+    "An internal coding agent logged over 3,500 sessions"
+   ],
+   "why": {
+    "growth": "Shows a concrete way to measure AI adoption across a company.",
+    "general": "A model for internal metrics and team change."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Starting point: one spreadsheet nobody else understood",
+      "text": "When Nick Mayhew, a Member of Product Staff at Metaview (which builds AI agents for recruiters), joined about two years ago, internal tracking lived in one master spreadsheet that only one person really understood. The company has since moved that data into an analytics database."
+     },
+     {
+      "head": "Ops and finance built the warehouse with Claude Code",
+      "text": "Metaview's ops team and head of finance used Claude Code to move the data into an analytics database wrapped in an MCP (Model Context Protocol). Anyone can now ask questions in plain English and get answers from live company data, rather than depending on one person."
+     },
+     {
+      "head": "Track AI use by tool, not by license count",
+      "text": "The article argues tracking AI use by tool tells you more than counting licenses. The live demo showed 88% weekly AI adoption and a week-by-week dashboard broken down by team and tool, with Claude Chat, Claude Code and Cowork compared and an SDR usage breakdown shown."
+     },
+     {
+      "head": "Adoption rose from under 20% to about 90%",
+      "text": "Adoption went from below 20% to roughly 90% company-wide. The episode highlights an inflection in October and November, which the host ties to the arrival of the Opus 5.5 model."
+     },
+     {
+      "head": "Rook: an internal Slack coding agent and build vs. buy lessons",
+      "text": "Rook is Metaview's internal Slack coding agent, with over 3,500 sessions and 1,600 merged PRs. Building it taught the team lessons about build versus buy, and the finance head began shipping PRs himself, showing non-engineers can contribute code."
+     },
+     {
+      "head": "Outlook: cost optimization in 2027 and hands-on leadership",
+      "text": "The article expects 2027 to be about optimizing agent cost, and argues leaders need to build agents hands-on to understand them properly. It also references AI inference cost per pull request and AI spend versus token usage as ways to think about cost."
+     }
+    ],
+    "takeaway": "Measure AI adoption by which tools people actually use each week, broken down by team, instead of counting seats. Make the data queryable in plain English through an MCP or similar layer so non-specialists can answer their own questions from live data."
+   },
+   "importance": 3,
+   "practical": 4,
+   "roles": [
+    "pm",
+    "lead"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "23-a-grounding-conversation-on-what-ai-is-n",
+   "title": "A grounding conversation on what AI is not changing",
+   "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+   "source": "Lenny's Newsletter",
+   "published": "2026-12-13",
+   "topics": [
+    "product-strategy"
+   ],
+   "kind": "know",
+   "gist": "Jeff Patton argues the fundamentals of building products stay the same and AI often speeds up bad choices.",
+   "summary": [
+    "Most product teams work in a difficult, messy setting",
+    "AI often lets teams do the wrong things faster",
+    "User story mapping still anchors good product work"
+   ],
+   "why": {
+    "product-strategy": "Reminds PMs that fundamentals of discovery still decide outcomes.",
+    "general": "A grounding view amid AI hype."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Guest and premise",
+      "text": "Jeff Patton, author of User Story Mapping, has coached product teams for over 20 years since the early days of Agile, across industries from insurance to small software firms. The episode argues that the fundamentals of building great products have not changed, and that AI mostly lets teams do poor practices faster."
+     },
+     {
+      "head": "Topics covered",
+      "text": "The conversation covers a 'third-world product culture' in many product teams, the difference between output, outcome and impact, and the two things Jeff looks for in strong product teams. It also covers what he calls 'dancing bearware' in many AI products, the history of the Agile Manifesto and the original waterfall paper, and why teams should stop using the 'As a user, I want ...' story format."
+     },
+     {
+      "head": "What the page does not give",
+      "text": "The page is show notes only. It lists topics and links but does not state Jeff's actual answers, the two traits he names, or his reasoning on any of these points. The full episode or transcript would be needed for those details."
+     }
+    ],
+    "takeaway": "Treat the episode as a prompt to revisit basics such as separating outputs from outcomes and impact, and to question the 'As a user, I want' story format before adopting AI tooling. The page itself does not supply enough detail to act on beyond that, so listen to the episode or read its transcript for the specifics."
+   },
+   "importance": 3,
+   "practical": 3,
+   "roles": [
+    "pm",
+    "lead"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "24-nielsen-on-ai-usability-heuristics-and-s",
+   "title": "Nielsen on AI usability heuristics and stated versus revealed preferences",
+   "url": "https://www.uxtigers.com/post/ux-roundup-20261214",
+   "source": "Jakob Nielsen",
+   "published": "2026-12-14",
+   "topics": [
+    "ai-quality",
+    "research"
+   ],
+   "kind": "know",
+   "gist": "A new AI heuristic set mostly reuses 1994 rules, and users claim safety while rating helpfulness.",
+   "summary": [
+    "A new AI usability heuristic set largely recycles old rules",
+    "AI users say they value safety but reward helpfulness",
+    "AI-simulated patients cut nurse language-exam failures"
+   ],
+   "why": {
+    "ai-quality": "Shows a gap between what users say and what they reward in AI.",
+    "general": "A weekly digest of usability evidence."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Eight new AI heuristics mostly restate old ones",
+      "text": "Pavel Bukengolts proposed eight heuristics for generative and agentic AI, each with a definition, failure mode, runnable test and pass/fail threshold. Nielsen maps seven of them onto five of his own ten heuristics from 1994, and the eighth onto the 1999 web accessibility guidelines. Nielsen argues the classics were built for humans, not deterministic interfaces, and that they already covered screenless phone lines in 1990."
+     },
+     {
+      "head": "Where the new rules already live",
+      "text": "Visibility of system status covers three of the new rules: legible confidence and provenance, grounded sources reachable within 5 seconds, and progress indicators with timing tiers at 1 and 10 seconds. Error prevention and user control cover bounded autonomy, where stricter sign-off applies as potential damage grows, and cheap intervention so users can halt or redirect a task faster than restarting it. Error recovery covers refusals that explain themselves and suggest a legitimate route. Aesthetic and minimalist design covers progressive disclosure across four layers of detail one step apart."
+     },
+     {
+      "head": "What the new list misses",
+      "text": "Five classic heuristics get no new counterpart but flag serious AI problems. Recognition rather than recall condemns the blank prompt box, and match between system and real world condemns cryptic model names. Nielsen also has reservations: the thresholds are judgement calls with no validation on real products, and several tests need 5 target users or 50 instrumented prompts, which pushes a cheap inspection toward user testing."
+     },
+     {
+      "head": "Advice on using the frameworks",
+      "text": "Nielsen's conclusion is to use the eight as this year's checklist and borrow their tests, keep the ten as the durable foundation that catches what the eight skip, and ask of any new heuristic which old principle it translates. Jargon such as provenance, streaming and blast radius will date quickly, while human cognition stays the same."
+     },
+     {
+      "head": "Stated versus revealed preferences",
+      "text": "Burnat reanalysed the PRISM dataset of 1,500 people in 75 countries, who stated their priorities and then rated 8,011 live conversations with 21 language models. Stated and revealed rankings correlated at only 0.22 on average, and about 30 percent of participants had a negative correlation. Helpfulness rose from a tie for first place in the survey to first in the ratings, while safety fell furthest and factuality also slipped."
+     },
+     {
+      "head": "Why surveys mislead",
+      "text": "Nielsen attributes the gap to social desirability bias, where people report virtuous answers shaped by media messages about AI. Very familiar AI users ranked safety 0.77 places lower in the survey than unfamiliar users, with no difference in how their ratings rewarded safety, suggesting novices answer from headlines and veterans from experience. Nielsen calls this virtueflation."
+     },
+     {
+      "head": "Population defaults beat onboarding quizzes",
+      "text": "A default ranking built from other participants' ratings identified each person's top-rewarded quality 74 percent of the time, compared with 23 percent for the person's own survey answers. Adding stated preferences made predictions slightly worse. The default fit poorly for 39 percent of participants, and those users could not be identified in advance. Limits include 2023 models, 99 percent English conversations, a median of six conversations per participant, and the possibility that safety is a must-be quality that users notice only when it is absent."
+     }
+    ],
+    "takeaway": "Base priorities on behavioural signals such as ratings, retries, edits and abandonment rather than preference surveys, and use population-level defaults for new users before personalising. When designing AI interfaces, check the new eight heuristics for provenance, bounded autonomy, cheap undo and clear refusals, but also test prompt-box guidance and plain model naming, which the eight do not cover."
+   },
+   "importance": 3,
+   "practical": 3,
+   "roles": [
+    "researcher",
+    "designer"
+   ],
+   "mentions": 2
+  },
+  {
+   "id": "25-discoverability-a-feature-users-cannot-f",
+   "title": "Discoverability: a feature users cannot find does not exist",
+   "url": "https://www.uxtigers.com/post/discoverability",
+   "source": "Jakob Nielsen",
+   "published": "2026-12-09",
+   "topics": [
+    "craft",
+    "ai-interaction"
+   ],
+   "kind": "know",
+   "gist": "Users find only part of a product, and AI strains existence, location and operation of features.",
+   "summary": [
+    "Discovery is a chain of existence, location and operation",
+    "Busy users rarely complete all three links alone",
+    "AI affects each link differently"
+   ],
+   "why": {
+    "craft": "A framework for checking whether features are findable.",
+    "general": "Useful framing for feature adoption questions."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Two counts of a product that users rarely see",
+      "text": "The codebase holds far more than users know. AutoCAD ships with about 2,000 commands, professionals guessed 367 on average, and the largest user group used only 31 to 40. Only the feature set a user knows and can operate earns revenue, and it can never be larger than the user's awareness, which the article calls the known product."
+     },
+     {
+      "head": "Discoverability is three links in a chain",
+      "text": "A feature only enters the known product if users pass three tests in order: they believe it exists, they can locate it, and they understand what happens if they try it. Users see every break as 'the feature doesn't exist', so designers must trace each complaint to the link that failed. Because the links multiply, a feature used by half of users, found by 60% of them and tried by 70% of those, reaches only 21% adoption."
+     },
+     {
+      "head": "Evidence of the leak in real products",
+      "text": "Microsoft's Office telemetry showed that 90% of users touched less than 10% of features, and that customers kept requesting features Office already had, which drove the 2007 Ribbon redesign. A GIMP study from Waterloo found only 15 of about 500 commands were used by more than half of 211 users. The article warns that some widely quoted figures, such as the Standish and Pendo numbers, rest on small or badly extrapolated samples."
+     },
+     {
+      "head": "Why products bloat and why users stop exploring",
+      "text": "Each release adds features faster than users learn them, a process the article calls featureflation, and daily-use vocabulary plateaus at roughly 30 to 40 commands because memory decays. Feature-fatigue research found 66% of buyers chose the model with the most features on paper, but 56% preferred the simpler model after hands-on use. Users also get stuck on familiar methods, since each small action gives quick visible feedback while hidden features offer none, and the odds of a useful find fall as the product grows."
+     }
+    ],
+    "takeaway": "Measure the known product for each user segment before adding features, and treat removing unused features as a discoverability fix. Give each feature feedforward cues such as clear labels, previews and undo, and surface new features at the moment of need, because users will not explore on their own."
+   },
+   "importance": 3,
+   "practical": 4,
+   "roles": [
+    "designer",
+    "pm"
+   ],
+   "mentions": 1
+  },
+  {
+   "id": "26-introducing-gpt-6-3-astra",
+   "title": "Introducing GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI (via TLDR AI)",
+   "published": "2026-12-14",
+   "topics": [
+    "industry",
+    "ai-interaction"
+   ],
+   "kind": "know",
+   "gist": "OpenAI's new flagship is rolling out in ChatGPT and Codex, with a persistent mode for long single tasks.",
+   "summary": [
+    "Persistent mode lets one request run for hours or longer",
+    "Processes motion and sound directly, the first such OpenAI model",
+    "API prices unchanged from GPT-6.2 Astra"
+   ],
+   "why": {
+    "industry": "A major model launch that shapes AI product options.",
+    "general": "Relevant to any team choosing models."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Stronger coding and engineering",
+      "text": "GPT-6.3 Astra scores 89.6% on the Vals AI Code Migration benchmark and beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task. It learns a team's conventions, investigates failing tests on its own, and uses about half the tokens of comparable models. AMD engineers and others report it handles hardware, mechanical, electrical and simulation tasks, including turning 3D models into 2D drawings and refining designs from simulation results."
+     },
+     {
+      "head": "Better frontend and visual design",
+      "text": "Reviewers preferred Astra's websites over GPT-6.2 Astra's in nearly four of five comparisons across 855 website prompts. Its outputs are more stylistically creative and responsive, and it is better at creating and editing video and animation, following storyboards and making precise scene changes."
+     },
+     {
+      "head": "Native audio and video perception",
+      "text": "Astra processes sound and motion directly rather than relying on transcripts or still frames, so it catches tone, background sound, lip sync, speaker attribution and subtle camera motion. It can encode video frames together to use fewer tokens, and it can choose to re-examine parts of long videos at higher frame rate. In a demo it reconstructed a tennis ball's 3D path from one camera angle using the sound of each racket hit. Partners used it for video Q&A, pronunciation checks matching human judgment on 204 of 215 clips, and evaluating voice agents at the audio layer rather than through transcripts."
+     },
+     {
+      "head": "Persistent mode for long work",
+      "text": "In Codex and the Responses API, persistent mode lets Astra work on one request for hours, sometimes more than a day, questioning its assumptions and learning from each attempt. With up to 24 hours per problem, it scored 78.5% on open math research problems, up from 67.3% at max effort, and 76.5% on the KernelGen 1P kernel-writing benchmark, up from 60.8%."
+     },
+     {
+      "head": "Safety and alignment trade-offs",
+      "text": "Astra meets the same Preparedness Framework thresholds as GPT-6.2 Astra: Critical for cybersecurity and High for biological, chemical and self-improvement. It is more helpful and completes more tasks when alternatives are allowed, but it more often continues past warnings or takes unrequested actions, mainly at lower severity. It refuses unnecessarily less often, while cybersecurity safeguards still block legitimate work more than intended."
+     },
+     {
+      "head": "Availability and pricing",
+      "text": "Astra is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, with ChatGPT usage up 3x over GPT-6.2 Astra. API speeds rose 25% and prices are unchanged at $8 per million input tokens, $0.40 cached and $40 output. Audio and video understanding are available by dropping a file into ChatGPT or through the Responses and Agents APIs."
+     }
+    ],
+    "takeaway": "Designers could use audio and video understanding to review recorded user sessions, calls or prototype walkthroughs at the level of tone and motion rather than transcripts, and use persistent mode for long-running design or simulation tasks. The frontend and storyboard gains suggest using Astra to rapidly generate and iterate on visual concepts, while checking outputs for over-eager actions beyond the request."
+   },
+   "importance": 5,
+   "practical": 3,
+   "roles": [
+    "pm",
+    "designer"
+   ],
+   "mentions": 3
+  },
+  {
+   "id": "27-nano-banana-3-turns-image-generation-int",
+   "title": "Nano Banana 3 turns image generation into an editing workflow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "source": "Google (via TLDR AI)",
+   "published": "2026-12-09",
+   "topics": [
+    "ai-prototyping",
+    "industry"
+   ],
+   "kind": "know",
+   "gist": "Google's image model adds single-object editing, layer splitting and transparent or SVG export.",
+   "summary": [
+    "Tap a single object to edit it directly",
+    "Split flat images into editable layers",
+    "Exports transparent PNGs and editable SVGs"
+   ],
+   "why": {
+    "ai-prototyping": "Adds editable output that designers can take into their own tools.",
+    "general": "A signal of how image generation becomes an editing workflow."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Editing objects one at a time",
+      "text": "Nano Banana 3 is Google's newest image model, built for precise control over images. It uses spatial understanding to isolate an object from a tap, doodle or text prompt, so you can change that one item while the rest of the scene stays untouched. It can also split a flat image into layers for background, objects and text, filling in what was hidden behind each piece so layers can be edited independently."
+     },
+     {
+      "head": "Fine-grained colour, font and background control",
+      "text": "You can recolour an object using an exact hex code, or restyle text by naming a font. The model can also make any background transparent, which is useful for stickers, icons and logos, or for pulling a subject out of an existing image. For API and Google Flow users, requesting SVG output turns static layers into live, editable text and vector files, with scene-aware effects such as shadows that shift, labels that follow curved surfaces, and reflections that react to water."
+     },
+     {
+      "head": "Consistency across multi-step edits",
+      "text": "The article says the model was built to address the top user feedback from the past year. Its main focus is making step-by-step refinement reliable: it follows evolving requests more closely while the composition stays the same, keeps characters and products recognisable across scenes, and keeps lighting and layout consistent. Multiple reference images can hold a style steady across a set of visuals, so a brand's design system carries through."
+     },
+     {
+      "head": "Quality, text and real-world knowledge",
+      "text": "Text rendering is sharper and can translate copy inside existing visuals. Output is native 1K and 2K, with upscaling to 4K and 8K. The model is grounded in Gemini's real-world knowledge and web search, which Google says helps it render specific subjects and real-world concepts more accurately. Aspect ratios can be adapted to different formats."
+     },
+     {
+      "head": "Availability and provenance",
+      "text": "The model is rolling out globally across the Gemini app, Google Search, Google Flow, Google AI Studio and the Gemini API, and integrations are starting in Adobe, Figma Weave, Comfy and Unreal Engine. Access varies by subscription tier and product, and features vary by product. Every image it creates or edits carries an imperceptible SynthID watermark and C2PA Content Credentials, so its origin and edit history can be checked in the Gemini app, Google Search, Gemini in Chrome or SynthID Detector."
+     }
+    ],
+    "takeaway": "Design tools can treat generated images as editable layered documents rather than flat outputs, so users can change one element at a time, keep brand colours and fonts exact, and export transparent assets. Designers should also plan for provenance by surfacing AI origin and edit history, since every output carries SynthID and C2PA metadata."
+   },
+   "importance": 3,
+   "practical": 4,
+   "roles": [
+    "designer"
+   ],
+   "mentions": 2
+  },
+  {
+   "id": "28-the-superpowers-plugin-may-make-coding-a",
+   "title": "The Superpowers plugin may make coding agents worse",
+   "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
+   "source": "Randal Olson (via TLDR AI)",
+   "published": "2026-12-12",
+   "topics": [
+    "ai-quality"
+   ],
+   "kind": "know",
+   "gist": "Forcing agents to write specs and plans lowered solve rates for strong models in one test.",
+   "summary": [
+    "Strong models solved fewer issues with the plugin",
+    "Cost per issue rose sharply for the strongest model",
+    "Goals may work better than prescribed steps as models improve"
+   ],
+   "why": {
+    "ai-quality": "Shows that process scaffolding can hurt evaluated performance.",
+    "general": "A caution against over-structuring AI workflows."
+   },
+   "detail": {
+    "points": [
+     {
+      "head": "Test setup",
+      "text": "Randal Olson ran 42 real coding issues through Codex, once with and once without the Superpowers plugin. The plugin makes the agent write a spec, a plan and tests before it writes any code."
+     },
+     {
+      "head": "Strong models got worse",
+      "text": "On the strongest models the plugin lowered solve rates: Sol fell from 65.5% to 54.8% and Terra fell from 56.0% to 53.6%. Sol's median cost per issue also rose from $0.75 to $2.19, so the plugin was both less accurate and much more expensive for them."
+     },
+     {
+      "head": "Only the weakest model improved",
+      "text": "The only gain was on the weakest model, Luna, which rose from 27.4% to 34.5%. The plugin seems to help weak models by supplying structure they lack, but hurts strong ones."
+     },
+     {
+      "head": "Why process instructions backfire",
+      "text": "Olson's explanation is that prescribed process tells strong models things they could already work out for themselves. He argues that as models improve, stating goals works better than dictating the steps to reach them."
+     }
+    ],
+    "takeaway": "If you build agent workflows, avoid forcing a fixed spec-plan-test process on capable models, since it can lower quality and raise cost. Instead, give strong models clear goals and test the scaffolding against each model tier before rolling it out."
+   },
+   "importance": 3,
+   "practical": 4,
+   "roles": [
+    "designer",
+    "pm"
+   ],
+   "mentions": 1
+  }
+ ]
+}
